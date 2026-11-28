@@ -1428,7 +1428,8 @@
     "keyword": "voice window grid macOS",
     "title": "Dynamic Window Grid Management via Voice Commands in macOS for Multi-Project Workflows",
     "category": "Window Management",
-    "published": false
+    "published": true,
+    "published_date": "November 28, 2026"
   },
   {
     "slug": "automated-financial-forecasting-voice-numbers-macos",
