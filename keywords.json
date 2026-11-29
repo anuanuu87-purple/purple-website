@@ -1444,7 +1444,8 @@
     "keyword": "BYOK voice email summarization macOS",
     "title": "Secure BYOK-Powered Voice Automation for Real-Time Email Summarization in macOS Mail",
     "category": "Privacy & Security",
-    "published": false
+    "published": true,
+    "published_date": "November 29, 2026"
   },
   {
     "slug": "hands-free-code-refactoring-xcode-voice-macos",
