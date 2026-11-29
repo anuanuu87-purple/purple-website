@@ -1436,7 +1436,8 @@
     "keyword": "voice Monte Carlo forecasting macOS",
     "title": "Automated Financial Forecasting in Numbers Using Voice-Driven Monte Carlo Simulations on macOS",
     "category": "Spreadsheet Math",
-    "published": false
+    "published": true,
+    "published_date": "November 29, 2026"
   },
   {
     "slug": "secure-byok-voice-email-summarization-macos",
