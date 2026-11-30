@@ -1452,7 +1452,8 @@
     "keyword": "voice code refactoring Xcode macOS",
     "title": "Hands-Free Code Refactoring in Xcode via Voice-Activated AI Agents on macOS",
     "category": "Developer Tools",
-    "published": false
+    "published": true,
+    "published_date": "November 30, 2026"
   },
   {
     "slug": "voice-enabled-github-issue-triage-macos",
