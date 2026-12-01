@@ -1460,6 +1460,77 @@
     "keyword": "voice GitHub issue triage macOS",
     "title": "Voice-Enabled macOS Terminal Shortcut Builder for Automating GitHub Issue Triage",
     "category": "Developer Workflow",
+    "published": true,
+    "published_date": "December 01, 2026"
+  },
+  {
+    "slug": "voice-triggered-macos-terminal-log-analysis",
+    "keyword": "macOS voice terminal log analysis automation",
+    "title": "Voice-Triggered macOS Terminal Scripts for Automated Log Analysis and Reporting",
+    "category": "Voice Automation",
+    "published": false
+  },
+  {
+    "slug": "hands-free-financial-modeling-numbers-voice-monte-carlo",
+    "keyword": "hands-free financial modeling Numbers voice Monte Carlo",
+    "title": "Hands-Free Creation of Financial Models in Numbers Using Voice-Driven Monte Carlo Simulations",
+    "category": "Document Automation",
+    "published": false
+  },
+  {
+    "slug": "byok-encrypted-voice-pdf-contract-review-macos",
+    "keyword": "BYOK encrypted voice PDF contract review macOS",
+    "title": "Secure BYOK-Encrypted Voice Commands for Real-Time PDF Contract Review on macOS",
+    "category": "Privacy & Security",
+    "published": false
+  },
+  {
+    "slug": "desktop-ai-agents-vs-cloud-chatbots-voice-devops-monitoring",
+    "keyword": "desktop AI agents vs cloud chatbots voice DevOps monitoring macOS",
+    "title": "Comparing Desktop AI Agents and Cloud Chatbots for Voice-Controlled macOS DevOps Monitoring",
+    "category": "AI Comparison",
+    "published": false
+  },
+  {
+    "slug": "voice-activated-spotify-queue-optimization-macos",
+    "keyword": "voice activated Spotify queue optimization macOS",
+    "title": "Voice-Activated Spotify Queue Optimization for Focus Sessions on macOS",
+    "category": "Media Playback",
+    "published": false
+  },
+  {
+    "slug": "voice-guided-web-scraping-python-local-vault-macos",
+    "keyword": "voice guided web scraping Python local credential vault macOS",
+    "title": "Automated Web Scraping with Voice-Guided Python Scripts and Local Credential Vault on macOS",
+    "category": "Web Scraping",
+    "published": false
+  },
+  {
+    "slug": "dynamic-window-tiling-voice-macos-productivity",
+    "keyword": "dynamic window tiling voice macOS productivity",
+    "title": "Dynamic Window Tiling via Voice in macOS: Boosting Multi-Task Productivity",
+    "category": "Window Management",
+    "published": false
+  },
+  {
+    "slug": "voice-first-legal-document-drafting-pages-ai-suggestions",
+    "keyword": "voice first legal document drafting Pages AI suggestions macOS",
+    "title": "Voice-First Drafting of Legal Documents in Pages with Real-Time AI Suggestions",
+    "category": "Document Automation",
+    "published": false
+  },
+  {
+    "slug": "voice-driven-kubernetes-namespace-shortcut-macos",
+    "keyword": "voice driven Kubernetes namespace shortcut macOS terminal",
+    "title": "Terminal Shortcut Generator: Voice-Driven Kubernetes Namespace Management on macOS",
+    "category": "DevOps",
+    "published": false
+  },
+  {
+    "slug": "privacy-first-voice-email-summaries-byok-macos",
+    "keyword": "privacy first voice email summaries BYOK macOS",
+    "title": "Privacy-First Voice Automation: Encrypting macOS Voice Commands with BYOK for Email Summaries",
+    "category": "Privacy & Security",
     "published": false
   }
 ]
