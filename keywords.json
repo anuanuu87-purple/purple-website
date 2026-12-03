@@ -1468,7 +1468,8 @@
     "keyword": "macOS voice terminal log analysis automation",
     "title": "Voice-Triggered macOS Terminal Scripts for Automated Log Analysis and Reporting",
     "category": "Voice Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 03, 2026"
   },
   {
     "slug": "hands-free-financial-modeling-numbers-voice-monte-carlo",
