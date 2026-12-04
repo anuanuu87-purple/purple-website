@@ -1484,7 +1484,8 @@
     "keyword": "BYOK encrypted voice PDF contract review macOS",
     "title": "Secure BYOK-Encrypted Voice Commands for Real-Time PDF Contract Review on macOS",
     "category": "Privacy & Security",
-    "published": false
+    "published": true,
+    "published_date": "December 04, 2026"
   },
   {
     "slug": "desktop-ai-agents-vs-cloud-chatbots-voice-devops-monitoring",
