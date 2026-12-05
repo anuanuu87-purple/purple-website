@@ -1500,7 +1500,8 @@
     "keyword": "voice activated Spotify queue optimization macOS",
     "title": "Voice-Activated Spotify Queue Optimization for Focus Sessions on macOS",
     "category": "Media Playback",
-    "published": false
+    "published": true,
+    "published_date": "December 05, 2026"
   },
   {
     "slug": "voice-guided-web-scraping-python-local-vault-macos",
