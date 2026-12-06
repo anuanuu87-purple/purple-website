@@ -1508,7 +1508,8 @@
     "keyword": "voice guided web scraping Python local credential vault macOS",
     "title": "Automated Web Scraping with Voice-Guided Python Scripts and Local Credential Vault on macOS",
     "category": "Web Scraping",
-    "published": false
+    "published": true,
+    "published_date": "December 06, 2026"
   },
   {
     "slug": "dynamic-window-tiling-voice-macos-productivity",
