@@ -1524,7 +1524,8 @@
     "keyword": "voice first legal document drafting Pages AI suggestions macOS",
     "title": "Voice-First Drafting of Legal Documents in Pages with Real-Time AI Suggestions",
     "category": "Document Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 07, 2026"
   },
   {
     "slug": "voice-driven-kubernetes-namespace-shortcut-macos",
