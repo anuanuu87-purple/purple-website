@@ -1532,7 +1532,8 @@
     "keyword": "voice driven Kubernetes namespace shortcut macOS terminal",
     "title": "Terminal Shortcut Generator: Voice-Driven Kubernetes Namespace Management on macOS",
     "category": "DevOps",
-    "published": false
+    "published": true,
+    "published_date": "December 08, 2026"
   },
   {
     "slug": "privacy-first-voice-email-summaries-byok-macos",
