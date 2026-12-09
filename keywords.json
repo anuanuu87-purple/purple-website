@@ -1540,6 +1540,77 @@
     "keyword": "privacy first voice email summaries BYOK macOS",
     "title": "Privacy-First Voice Automation: Encrypting macOS Voice Commands with BYOK for Email Summaries",
     "category": "Privacy & Security",
+    "published": true,
+    "published_date": "December 09, 2026"
+  },
+  {
+    "slug": "voice-driven-macos-ci-cd-pipeline-orchestration",
+    "keyword": "macOS voice CI/CD automation",
+    "title": "Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands and Terminal Shortcuts",
+    "category": "Voice Automation",
+    "published": false
+  },
+  {
+    "slug": "secure-voice-powered-pdf-data-extraction-numbers",
+    "keyword": "voice PDF extraction macOS",
+    "title": "Secure Voice-Powered PDF Data Extraction Directly into Numbers Using Local LLMs",
+    "category": "Document Drafting",
+    "published": false
+  },
+  {
+    "slug": "compare-desktop-ai-agents-cloud-chatbots-macos-productivity",
+    "keyword": "desktop AI agents vs cloud chatbots macOS",
+    "title": "Desktop AI Agents vs Cloud Chatbots: Which Boosts macOS Productivity More?",
+    "category": "AI Comparison",
+    "published": false
+  },
+  {
+    "slug": "byok-encrypted-voice-commands-email-summarizer-macos",
+    "keyword": "BYOK voice email summarizer macOS",
+    "title": "BYOK-Encrypted Voice Commands for Real-Time Email Summarization in macOS Mail",
+    "category": "Privacy & Security",
+    "published": false
+  },
+  {
+    "slug": "voice-controlled-spotify-playlist-sync-remote-teams-macos",
+    "keyword": "voice Spotify playlist macOS",
+    "title": "Synchronize Remote Team Playlists with Voice-Controlled Spotify on macOS",
+    "category": "Media Playback",
+    "published": false
+  },
+  {
+    "slug": "hands-free-web-scraping-python-voice-macos-credential-vault",
+    "keyword": "voice web scraping macOS",
+    "title": "Hands-Free Web Scraping with Python Voice Prompts and Secure Credential Vault on macOS",
+    "category": "Web Scraping",
+    "published": false
+  },
+  {
+    "slug": "dynamic-voice-window-tiling-macos-multi-project-workflow",
+    "keyword": "voice window tiling macOS",
+    "title": "Dynamic Voice-Activated Window Tiling for Multi-Project macOS Workflows",
+    "category": "Window Management",
+    "published": false
+  },
+  {
+    "slug": "voice-driven-spreadsheet-monte-carlo-simulations-numbers-macos",
+    "keyword": "voice Monte Carlo macOS Numbers",
+    "title": "Run Monte Carlo Simulations in Numbers with Voice Commands on macOS",
+    "category": "Spreadsheet Math",
+    "published": false
+  },
+  {
+    "slug": "terminal-shortcut-voice-generator-kubernetes-deployments-macos",
+    "keyword": "voice terminal shortcut Kubernetes macOS",
+    "title": "Generate Terminal Shortcuts by Voice for Kubernetes Deployments on macOS",
+    "category": "Developer Tools",
+    "published": false
+  },
+  {
+    "slug": "privacy-first-voice-automation-macos-document-review-encryption",
+    "keyword": "privacy voice automation macOS",
+    "title": "Privacy-First Voice Automation for Encrypted Document Review on macOS",
+    "category": "Privacy & Security",
     "published": false
   }
 ]
