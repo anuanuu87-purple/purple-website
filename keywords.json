@@ -1548,7 +1548,8 @@
     "keyword": "macOS voice CI/CD automation",
     "title": "Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands and Terminal Shortcuts",
     "category": "Voice Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 10, 2026"
   },
   {
     "slug": "secure-voice-powered-pdf-data-extraction-numbers",

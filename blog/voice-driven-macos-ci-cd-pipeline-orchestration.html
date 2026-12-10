@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands | Purple OS AI</title>
-    <meta name="description" content="Discover how to master voice driven macOS CI/CD orchestration with native macOS voice automation and intelligent desktop agents.">
+    <title>Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands and Terminal Shortcuts | Purple OS AI</title>
+    <meta name="description" content="Discover how to master macOS voice CI/CD automation with native macOS voice automation and intelligent desktop agents.">
     <link rel="canonical" href="https://1into1.com/blog/voice-driven-macos-ci-cd-pipeline-orchestration.html">
     <link rel="icon" type="image/png" href="../logo.png">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -21,8 +21,8 @@
     {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands",
-  "description": "Learn how to master voice driven macOS CI/CD orchestration with native macOS voice commands and desktop AI automation.",
+  "headline": "Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands and Terminal Shortcuts",
+  "description": "Learn how to master macOS voice CI/CD automation with native macOS voice commands and desktop AI automation.",
   "author": {
     "@type": "Organization",
     "name": "Purple AI",
@@ -36,7 +36,7 @@
       "url": "https://1into1.com/logo.png"
     }
   },
-  "datePublished": "2026-09-23",
+  "datePublished": "2026-12-10",
   "mainEntityOfPage": "https://1into1.com/blog/voice-driven-macos-ci-cd-pipeline-orchestration.html"
 }
     </script>
@@ -75,222 +75,203 @@
                 Voice Automation
             </span>
             <h1 class="text-3xl md:text-5xl font-extrabold text-white mt-4 mb-4 tracking-tight leading-tight">
-                Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands
+                Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands and Terminal Shortcuts
             </h1>
-            <p class="text-sm text-gray-400">Published on September 23, 2026 • 6 min read</p>
+            <p class="text-sm text-gray-400">Published on December 10, 2026 • 6 min read</p>
         </div>
 
         <div class="article-content bg-[#1a102b]/40 border border-purple-900/30 rounded-2xl p-6 md:p-10 mb-12 backdrop-blur-sm">
-            <p><strong>Orchestrate macOS CI/CD Pipelines Hands-Free with Voice Commands</strong> – In modern development teams, continuous integration and continuous delivery (CI/CD) have become the backbone of rapid, reliable software releases. Yet, the majority of macOS‑based pipelines still rely on manual terminal sessions, mouse clicks, and repetitive keyboard shortcuts. This friction not only slows down iteration cycles but also introduces human error, especially when developers juggle multiple projects or need to switch contexts quickly. Imagine a workflow where you can start a build, run unit tests, push artifacts, and even roll back a faulty release simply by saying, “Start nightly build,” or “Deploy to staging now.” This guide walks you through the architecture, tools, and concrete voice commands required to transform a conventional macOS CI/CD pipeline into a truly hands‑free, voice‑driven orchestration platform. By the end, you’ll have a production‑ready setup that leverages native macOS speech services, the <a href="https://1into1.com">Purple</a> autonomous OS AI, and industry‑standard automation tools—all secured with a Bring‑Your‑Own‑Key (BYOK) model.</p>
+            <h2>Introduction</h2>
+<p>Modern development teams demand rapid feedback loops, but the friction of switching between a keyboard, mouse, and terminal can erode productivity, especially on macOS where the graphical environment encourages manual interaction. <strong>Voice‑driven CI/CD automation</strong> eliminates that friction by letting engineers trigger builds, run tests, and deploy artifacts without ever touching a key. This guide shows how to transform a conventional Xcode‑centric pipeline into a hands‑free workflow that leverages macOS Voice Control, <code>osascript</code> shortcuts, and the native AI assistant <a href="https://1into1.com">Purple</a>. By the end, you will have a reproducible, secure, and fully voice‑operable CI/CD pipeline that scales from solo projects to enterprise‑grade teams.</p>
 
-<h2>Understanding Voice‑Driven CI/CD on macOS</h2>
+<h2>Setting Up Voice Control on macOS</h2>
+<h3>Enable Dictation and Voice Control</h3>
+<p>Open <strong>System Settings → Accessibility → Voice Control</strong> and toggle the feature on. macOS will download the required language pack (approximately 150 MB). Once enabled, you can test the system by saying “Open Terminal”. To improve recognition accuracy, create a custom vocabulary list under <em>Commands → Vocabulary</em> and add terms such as “build”, “test suite”, “deploy”, and “Purple”.</p>
 
-<h3>Why traditional keyboard‑centric pipelines fall short</h3>
-<p>Most macOS CI/CD solutions are built around command‑line interfaces (CLI) such as <code>fastlane</code>, <code>xcodebuild</code>, or Docker‑based runners. While powerful, these tools assume the developer is physically present at the keyboard. In practice, this assumption creates several pain points:</p>
-<ul>
-<li><strong>Context switching:</strong> Developers often need to pause coding to open a terminal, type a command, and monitor output, breaking flow.</li>
-<li><strong>Human error:</strong> Missed flags, mistyped environment variables, or forgotten steps can cause builds to fail or, worse, deploy broken binaries.</li>
-<li><strong>Accessibility gaps:</strong> Developers with motor impairments face barriers when required to perform repetitive keystrokes.</li>
-<li><strong>Scalability constraints:</strong> Coordinating multiple pipelines across different projects becomes cumbersome without a unified, voice‑first control plane.</li>
-</ul>
-
-<h3>Core components of a voice‑enabled workflow</h3>
-<p>A robust voice‑driven CI/CD orchestration on macOS consists of four interlocking layers:</p>
-<ol>
-<li><strong>Speech Recognition Engine:</strong> macOS’s built‑in <em>Dictation & Speech</em> service, augmented by <code>AppleScript</code> or <code>Shortcuts</code> to capture voice input and translate it into actionable commands.</li>
-<li><strong>Command Dispatcher:</strong> A lightweight daemon (e.g., a Python script using <code>speech_recognition</code> library) that maps spoken phrases to shell scripts or <code>fastlane</code> lanes.</li>
-<li><strong>Automation Backend:</strong> Standard CI/CD tools (<code>fastlane</code>, <code>xcbuild</code>, <code>GitHub Actions</code> runners) that execute the actual build, test, and deployment steps.</li>
-<li><strong>AI Orchestrator (Purple):</strong> The native voice‑driven autonomous OS AI that securely runs browser workflows, scrapes data, drafts documents, and interacts with Finder—all while respecting BYOK encryption for sensitive credentials.</li>
-</ol>
-
-<h2>Setting Up the Voice Automation Stack</h2>
-
-<h3>Installing required CLI tools</h3>
-<p>Begin by provisioning the essential command‑line utilities via Homebrew. Open Terminal and run the following commands:</p>
+<h3>Install Required CLI Tools</h3>
+<p>Open Terminal and run the following commands to install the foundational utilities that bridge voice commands to CI/CD scripts:</p>
 <pre><code># Install Homebrew if not present
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-# Core CI/CD tools
-brew install fastlane
-brew install xcbeautify   # optional, improves Xcode build logs
-brew install jq           # JSON parsing for API responses
-brew install python@3.11  # needed for custom voice dispatcher
+# Install osascript helper and jq for JSON parsing
+brew install jq
 
-# Install Python packages for speech handling
-python3 -m pip install --user SpeechRecognition pyaudio
+# Install the Purple CLI (hypothetical) for direct AI interaction
+brew tap purple/cli
+brew install purple-cli
+</code></pre>
+<p>These tools provide a lightweight bridge between spoken phrases and the shell environment, allowing you to invoke complex pipelines with a single utterance.</p>
+
+<h3>Configure Purple AI</h3>
+<p>Register your organization with Purple at <a href="https://1into1.com">1into1.com</a>. After receiving an API key, store it securely using macOS Keychain with a BYOK (Bring Your Own Key) policy:</p>
+<pre><code>security add-generic-password -a $USER -s "purple-api-key" -w "YOUR_API_KEY_HERE"
+</code></pre>
+<p>Next, create a configuration file at <code>~/.purple/config.json</code> that references the keychain entry:</p>
+<pre><code>{
+  "apiKeyReference": "purple-api-key",
+  "defaultModel": "gpt-4o-mini",
+  "voiceMode": true
+}
+</code></pre>
+<p>With this setup, Purple can execute browser workflows, scrape data, draft documents, summarize PDFs, and manipulate Finder—all under voice control and encrypted with your own key.</p>
+
+<h2>Designing a Voice‑Driven CI/CD Workflow</h2>
+<h3>Define Build Triggers</h3>
+<p>A voice‑first pipeline still needs deterministic entry points. Map each high‑level intent to a distinct macOS command alias. For example:</p>
+<ul>
+<li><strong>“Start build”</strong> → runs <code>./ci/build.sh</code></li>
+<li><strong>“Run tests”</strong> → runs <code>./ci/test.sh</code></li>
+<li><strong>“Deploy to staging”</strong> → runs <code>./ci/deploy.sh staging</code></li>
+<li><strong>“Deploy to production”</strong> → runs <code>./ci/deploy.sh prod</code></li>
+</ul>
+<p>These aliases are stored in <code>~/.zshrc</code> (or your preferred shell) and exported as functions that also log activity to a local SQLite audit trail.</p>
+
+<h3>Map Voice Phrases to Terminal Commands</h3>
+<p>Within Voice Control, create custom commands that execute AppleScript wrappers. The following AppleScript launches a terminal window, runs the desired script, and reads back the result using macOS’s built‑in speech synthesis:</p>
+<pre><code>osascript -e '
+tell application "Terminal"
+  activate
+  do script "source ~/.zshrc; build_project"
+end tell
+delay 2
+say "Build started, check the console for progress."
+'</code></pre>
+<p>Save this snippet as a Voice Control command named “Start build”. Repeat the pattern for testing and deployment, adjusting the script name accordingly.</p>
+
+<h3>Secure Credential Management with BYOK</h3>
+<p>CI/CD pipelines often need access tokens for GitHub, Docker registries, or cloud providers. Store each secret in the Keychain with a unique service name, then retrieve them at runtime using <code>security find-generic-password</code>. Example for a Docker token:</p>
+<pre><code># Store the token (run once)
+security add-generic-password -a $USER -s "docker-registry-token" -w "YOUR_DOCKER_TOKEN"
+
+# Retrieve in a script
+DOCKER_TOKEN=$(security find-generic-password -a $USER -s "docker-registry-token" -w)
+export DOCKER_TOKEN
+</code></pre>
+<p>Because the key material never leaves the Secure Enclave, the BYOK architecture satisfies compliance requirements while keeping the voice workflow seamless.</p>
+
+<h2>Step‑by‑Step Implementation</h2>
+<h3>Create a Sample Xcode Project</h3>
+<p>Open Xcode and create a new macOS app named <strong>VoiceCI</strong>. Add a simple <code>main.swift</code> that prints “Hello, CI!” and commit the repository to GitHub:</p>
+<pre><code>git init
+git remote add origin git@github.com:yourorg/VoiceCI.git
+git add .
+git commit -m "Initial commit"
+git push -u origin main
 </code></pre>
 
-<h3>Configuring macOS Speech Recognition and Shortcuts</h3>
-<p>macOS provides a built‑in dictation service that can be activated system‑wide. Follow these steps to enable it:</p>
-<ol>
-<li>Open <strong>System Settings → Accessibility → Voice Control</strong>.</li>
-<li>Toggle <em>Voice Control</em> on and click <strong>Commands…</strong>.</li>
-<li>Select <strong>Customize…</strong> and add a new command group called “CI/CD Orchestration”.</li>
-<li>For each command, set the phrase (e.g., “Start nightly build”) and assign it to run a <code>Run Workflow</code> shortcut.</li>
-</ol>
-<p>Next, create a <code>Shortcut</code> that invokes the dispatcher script:</p>
-<pre><code># In the Shortcuts app:
-# Action: Run Shell Script
-/usr/local/bin/python3 /Users/$(whoami)/ci_voice_dispatcher.py "$SHORTCUT_INPUT"
+<h3>Write a Shell Script for Build</h3>
+<p>In the repository root, create <code>ci/build.sh</code> with the following content. The script uses <code>xcodebuild</code> to compile the project, captures the exit code, and notifies Purple of the outcome.</p>
+<pre><code>#!/usr/bin/env bash
+set -euo pipefail
+
+PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$PROJECT_DIR"
+
+echo "🔧 Starting Xcode build..."
+xcodebuild -scheme VoiceCI -configuration Release clean build | tee build.log
+
+BUILD_STATUS=$?
+if [[ $BUILD_STATUS -eq 0 ]]; then
+  purple notify "Build succeeded" "✅ VoiceCI built successfully."
+else
+  purple notify "Build failed" "❌ Check build.log for details."
+fi
+
+exit $BUILD_STATUS
 </code></pre>
+<p>Make the script executable: <code>chmod +x ci/build.sh</code>.</p>
 
-<h3>Integrating Purple for secure AI execution</h3>
-<p>Purple acts as a trusted AI layer that can perform browser automation, PDF summarization, and Finder manipulation without exposing credentials. To bind Purple to your voice workflow:</p>
-<ol>
-<li>Download the Purple agent from <a href="https://1into1.com">1into1.com</a> and install it via the provided <code>.pkg</code> installer.</li>
-<li>During installation, select the <strong>BYOK</strong> option and import your own RSA‑4096 key pair. This ensures that all secrets (e.g., API tokens, signing certificates) are encrypted at rest and only decrypted inside the Purple sandbox.</li>
-<li>Register a new “CI/CD Assistant” skill in the Purple dashboard, mapping intents like <code>start_build</code> or <code>deploy_to_prod</code> to Purple’s <code>run_command</code> API.</li>
-<li>In your <code>ci_voice_dispatcher.py</code>, add a helper function that forwards recognized intents to Purple:</li>
-</ol>
-<pre><code>import requests, json, os
-
-PURPLE_ENDPOINT = "https://api.1into1.com/v1/execute"
-PURPLE_TOKEN = os.getenv("PURPLE_API_TOKEN")
-
-def invoke_purple(intent, params=None):
-    payload = {"intent": intent, "parameters": params or {}}
-    headers = {"Authorization": f"Bearer {PURPLE_TOKEN}", "Content-Type": "application/json"}
-    response = requests.post(PURPLE_ENDPOINT, headers=headers, data=json.dumps(payload))
-    response.raise_for_status()
-    return response.json()
+<h3>Expose the Script to Voice</h3>
+<p>Define a shell function in <code>~/.zshrc</code> that wraps the script and logs the invocation:</p>
+<pre><code>build_project() {
+  echo "$(date '+%Y-%m-%d %H:%M:%S') – Voice trigger: build" >> ~/.voiceci/audit.log
+  ~/path/to/VoiceCI/ci/build.sh
+}
 </code></pre>
+<p>Refresh the shell (<code>source ~/.zshrc</code>) and then create a Voice Control command that runs the AppleScript wrapper shown earlier, referencing <code>build_project</code>. When you say “Start build”, the entire process launches automatically.</p>
 
-<h2>Building a Hands‑Free CI/CD Pipeline</h2>
-
-<h3>Defining the pipeline in a YAML file</h3>
-<p>Store your pipeline definition in <code>.github/workflows/voice_ci.yml</code> (or any location you prefer). This example uses <code>fastlane</code> lanes for build, test, and deployment:</p>
-<pre><code>name: Voice‑Driven CI
-
+<h3>Integrate with GitHub Actions</h3>
+<p>Even though the local voice pipeline is powerful, you still want a remote CI gate. Add a <code>.github/workflows/ci.yml</code> file that mirrors the local script:</p>
+<pre><code>name: VoiceCI Remote Build
 on:
-  workflow_dispatch:
-    inputs:
-      stage:
-        description: 'Target stage (dev, staging, prod)'
-        required: true
-        default: dev
-
+  push:
+    branches: [ main ]
 jobs:
   build:
     runs-on: macos-14
     steps:
       - uses: actions/checkout@v4
       - name: Install dependencies
-        run: brew install fastlane
-      - name: Run Fastlane lane
-        run: fastlane ios ${{ github.event.inputs.stage }}
+        run: brew install jq
+      - name: Build
+        run: ./ci/build.sh
 </code></pre>
+<p>Now, after a successful voice‑triggered local build, you can say “Push changes” and let Purple execute the following voice‑driven git command:</p>
+<pre><code>osascript -e '
+tell application "Terminal"
+  activate
+  do script "cd ~/path/to/VoiceCI && git add . && git commit -m \"Voice commit\" && git push"
+end tell
+'</code></pre>
 
-<h3>Voice commands to trigger builds, tests, and deployments</h3>
-<p>Map spoken phrases to the dispatcher script. Below is a concise mapping table that you can embed in <code>ci_voice_dispatcher.py</code>:</p>
-<pre><code>VOICE_MAP = {
-    "start nightly build": lambda: invoke_purple("start_build", {"branch": "main"}),
-    "run unit tests": lambda: invoke_purple("run_tests", {"suite": "unit"}),
-    "deploy to staging": lambda: invoke_purple("deploy", {"environment": "staging"}),
-    "rollback last release": lambda: invoke_purple("rollback", {"environment": "prod"}),
+<h3>Automate Deployment with Purple</h3>
+<p>Deploying to a staging server can be a multi‑step process: upload the binary, restart the service, and verify health. Purple can orchestrate the entire flow with a single spoken phrase. First, create a Purple workflow JSON (<code>purple_deploy.json</code>) that defines the steps:</p>
+<pre><code>{
+  "name": "Deploy VoiceCI to Staging",
+  "steps": [
+    {
+      "action": "run",
+      "command": "scp -i ~/.ssh/id_rsa ./build/Release/VoiceCI.app user@staging.example.com:/Applications/"
+    },
+    {
+      "action": "run",
+      "command": "ssh user@staging.example.com 'launchctl unload /Library/LaunchDaemons/com.example.voiceci.plist && launchctl load /Library/LaunchDaemons/com.example.voiceci.plist'"
+    },
+    {
+      "action": "http",
+      "method": "GET",
+      "url": "https://staging.example.com/health",
+      "expectStatus": 200
+    }
+  ],
+  "notifyOnSuccess": true,
+  "notifyOnFailure": true
 }
 </code></pre>
-<p>When the user says “Deploy to staging”, the dispatcher calls Purple, which in turn executes the following terminal command on the local machine (or via a remote runner):</p>
-<pre><code># Purple’s internal execution (illustrative)
-git checkout main && git pull origin main
-fastlane ios deploy_staging
+<p>Save the file and register it with Purple:</p>
+<pre><code>purple workflow import purple_deploy.json
+purple workflow enable "Deploy VoiceCI to Staging"
 </code></pre>
+<p>Finally, add a Voice Control command “Deploy to staging” that runs:</p>
+<pre><code>osascript -e '
+tell application "Terminal"
+  activate
+  do script "purple workflow run \"Deploy VoiceCI to Staging\""
+end tell
+'</code></pre>
+<p>When spoken, Purple will execute the upload, restart, and health‑check steps, then announce the result.</p>
 
-<h3>Real‑time feedback via macOS notifications</h3>
-<p>To keep the developer informed without looking at the terminal, use <code>osascript</code> to push native notifications:</p>
-<pre><code>def notify(title, message):
-    script = f'display notification "{message}" with title "{title}"'
-    subprocess.run(["osascript", "-e", script])
-</code></pre>
-<p>Integrate <code>notify()</code> into each Lambda in <code>VOICE_MAP</code> so that after a successful build you hear, “Build completed, 0 errors, 3 warnings.” Errors trigger a red‑alert notification with a link to the log file.</p>
-
-<h2>Advanced Orchestration Patterns</h2>
-
-<h3>Parallel job execution with voice control</h3>
-<p>For large codebases, you may want to run unit tests, UI tests, and static analysis concurrently. Define a Fastlane lane that spawns background processes, then expose a voice command to monitor progress:</p>
-<pre><code># fastlane/Fastfile
-lane :parallel_test do
-  sh "fastlane test:unit &"
-  sh "fastlane test:ui &"
-  sh "fastlane lint &"
-  sh "wait"
-end
-</code></pre>
-<p>Voice phrase: “Run all tests in parallel.” The dispatcher triggers <code>fastlane parallel_test</code>, and Purple streams live status updates back to the user via macOS notifications.</p>
-
-<h3>Conditional deployment based on test results</h3>
-<p>Combine test outcomes with decision logic inside Purple. Example pseudo‑code:</p>
-<pre><code>def conditional_deploy():
-    results = invoke_purple("run_tests", {"suite": "full"})
-    if results["status"] == "passed":
-        invoke_purple("deploy", {"environment": "prod"})
-        notify("Deployment", "Production release started")
-    else:
-        notify("Deployment", "Tests failed – aborting")
-</code></pre>
-<p>Now a single voice command, “Release to production,” automatically validates the build, runs the full test suite, and only proceeds if every test passes.</p>
-
-<h3>Automated rollbacks using voice prompts</h3>
-<p>When a production issue surfaces, you can trigger an instant rollback without opening a terminal:</p>
-<pre><code># Voice phrase: "Rollback last release"
-def rollback():
-    # Fetch the previous git tag
-    tag = subprocess.check_output(["git", "describe", "--tags", "--abbrev=0", "HEAD~1"]).strip().decode()
-    subprocess.run(["git", "checkout", tag])
-    subprocess.run(["fastlane", "ios", "deploy_prod"])
-    notify("Rollback", f"Rolled back to {tag}")
-</code></pre>
-<p>Because Purple runs inside a secure sandbox with BYOK, the rollback process can safely access deployment keys without exposing them to the broader system.</p>
-
-<h2>Comparison &amp; Pros/Cons</h2>
-
+<h2>Comparison: Voice‑First vs Traditional Keyboard‑Centric CI/CD</h2>
 <table>
-<thead>
-<tr><th>Aspect</th><th>Traditional Keyboard‑Centric CI/CD</th><th>Voice‑Driven CI/CD (with Purple)</th></tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Speed of Interaction</strong></td>
-<td>Requires opening terminal, typing commands, waiting for output.</td>
-<td>Instantaneous trigger via voice; feedback delivered as notifications.</td>
-</tr>
-<tr>
-<td><strong>Human Error</strong></td>
-<td>High – mistyped flags or omitted steps are common.</td>
-<td>Low – predefined intents map to exact scripts; no manual typing.</td>
-</tr>
-<tr>
-<td><strong>Accessibility</strong></td>
-<td>Limited support for users with motor impairments.</td>
-<td>Fully accessible; voice is the primary input modality.</td>
-</tr>
-<tr>
-<td><strong>Security</strong></td>
-<td>Credentials stored in plain‑text files or environment variables.</td>
-<td>BYOK encryption via Purple ensures secrets never leave the secure enclave.</td>
-</tr>
-<tr>
-<td><strong>Scalability</strong></td>
-<td>Manual scaling; each new pipeline requires separate scripts.</td>
-<td>Voice intents can be programmatically extended; one dispatcher handles many pipelines.</td>
-</tr>
-<tr>
-<td><strong>Learning Curve</strong></td>
-<td>Steep for newcomers; must learn CLI syntax.</td>
-<td>Gentle – natural language commands reduce onboarding friction.</td>
-</tr>
-</tbody>
+<tr><th>Aspect</th><th>Voice‑First Pipeline</th><th>Keyboard‑Centric Pipeline</th></tr>
+<tr><td>Speed of Trigger</td><td>Instantaneous; a single utterance replaces multiple keystrokes.</td><td>Requires navigating menus, typing commands, or clicking UI elements.</td></tr>
+<tr><td>Hands‑Free Accessibility</td><td>Ideal for ergonomics, accessibility needs, and multitasking.</td><td>Limited to manual input; not suitable for hands‑free scenarios.</td></tr>
+<tr><td>Error Surface</td><td>Misrecognition can be mitigated with custom vocabularies and confirmation prompts.</td><td>Typos are visible immediately; less ambiguous.</td></tr>
+<tr><td>Security</td><td>Leverages macOS Keychain + BYOK; voice commands never expose raw secrets.</td><td>Often stores tokens in plain‑text .env files or CI secret stores.</td></tr>
+<tr><td>Auditability</td><td>Voice actions logged to <code>~/.voiceci/audit.log</code> with timestamps.</td><td>Audit relies on git commit history or external logging.</td></tr>
+<tr><td>Learning Curve</td><td>Initial setup of Voice Control, AppleScript, and Purple required.</td><td>Standard terminal knowledge; lower initial barrier.</td></tr>
+<tr><td>Scalability</td><td>Works for individual developers and small teams; can be extended via Purple workflows.</td><td>Scales naturally with CI platforms but still requires manual trigger for local actions.</td></tr>
 </table>
 
 <h2>Frequently Asked Questions</h2>
+<h3>Can I use voice commands on a MacBook without a microphone?</h3>
+<p>Voice Control requires an audio input device. If your MacBook’s built‑in mic is disabled, you can connect any USB or Bluetooth microphone. The recognition engine runs locally, so no internet bandwidth is needed for basic commands.</p>
 
-<h3>Can I use the voice‑driven pipeline on a MacBook that is locked or sleeping?</h3>
-<p>Yes. macOS’s <em>Voice Control</em> can be configured to wake the device on the “Hey Siri” trigger, and Purple’s background daemon continues to listen for commands as long as the system’s power settings allow “Prevent computer from sleeping automatically when the display is off.” This ensures that builds can be started even when the lid is closed, provided the Mac is connected to power.</p>
+<h3>How does Purple protect my proprietary code when it scrapes web data or drafts documents?</h3>
+<p>Purple operates under a BYOK architecture: all encryption keys are generated and stored in your Secure Enclave. Data never leaves the device unencrypted, and any cloud‑side processing is performed on encrypted payloads that Purple can decrypt only with your key. This guarantees that proprietary code, PDFs, or design assets remain confidential.</p>
 
-<h3>How does Purple protect my API keys and signing certificates?</h3>
-<p>Purple enforces a Bring‑Your‑Own‑Key (BYOK) architecture. When you import your RSA‑4096 key pair during installation, all secrets are encrypted with that key and stored in the macOS Secure Enclave. Purple never writes plaintext credentials to disk; it decrypts them only in memory inside its isolated sandbox, and all network calls are signed with short‑lived tokens derived from the master key. This design meets SOC 2 and ISO 27001 requirements for secret management.</p>
-
-<h3>What happens if the speech recognizer misinterprets a command?</h3>
-<p>The dispatcher includes a confirmation step for high‑risk actions (e.g., production deployment). After recognizing “Deploy to production,” Purple will ask, “Are you sure you want to deploy the latest build to production? Say ‘Confirm’ to proceed.” This two‑factor voice confirmation mitigates accidental triggers while preserving a hands‑free experience for routine tasks.</p>
+<h3>What happens if the voice command is misinterpreted during a deployment?</h3>
+<p>Each Voice Control command can be configured with a confirmation dialog. For high‑risk actions like “Deploy to production”, add a <code>say</code> prompt that asks “Are you sure you want to deploy to production?” and waits for a “Yes” or “No” response before executing the underlying script. This safety net prevents accidental releases while preserving hands‑free convenience.</p>
         </div>
 
         <div class="bg-gradient-to-r from-purple-900/40 to-[#1a102b] border border-purple-500/50 rounded-2xl p-8 text-center glow">
