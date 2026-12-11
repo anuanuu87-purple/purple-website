@@ -1556,7 +1556,8 @@
     "keyword": "voice PDF extraction macOS",
     "title": "Secure Voice-Powered PDF Data Extraction Directly into Numbers Using Local LLMs",
     "category": "Document Drafting",
-    "published": false
+    "published": true,
+    "published_date": "December 11, 2026"
   },
   {
     "slug": "compare-desktop-ai-agents-cloud-chatbots-macos-productivity",
