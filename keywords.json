@@ -1580,7 +1580,8 @@
     "keyword": "voice Spotify playlist macOS",
     "title": "Synchronize Remote Team Playlists with Voice-Controlled Spotify on macOS",
     "category": "Media Playback",
-    "published": false
+    "published": true,
+    "published_date": "December 14, 2026"
   },
   {
     "slug": "hands-free-web-scraping-python-voice-macos-credential-vault",
