@@ -1588,7 +1588,8 @@
     "keyword": "voice web scraping macOS",
     "title": "Hands-Free Web Scraping with Python Voice Prompts and Secure Credential Vault on macOS",
     "category": "Web Scraping",
-    "published": false
+    "published": true,
+    "published_date": "December 15, 2026"
   },
   {
     "slug": "dynamic-voice-window-tiling-macos-multi-project-workflow",
