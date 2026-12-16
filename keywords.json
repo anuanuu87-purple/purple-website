@@ -1596,7 +1596,8 @@
     "keyword": "voice window tiling macOS",
     "title": "Dynamic Voice-Activated Window Tiling for Multi-Project macOS Workflows",
     "category": "Window Management",
-    "published": false
+    "published": true,
+    "published_date": "December 16, 2026"
   },
   {
     "slug": "voice-driven-spreadsheet-monte-carlo-simulations-numbers-macos",
