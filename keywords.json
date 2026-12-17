@@ -1612,7 +1612,8 @@
     "keyword": "voice terminal shortcut Kubernetes macOS",
     "title": "Generate Terminal Shortcuts by Voice for Kubernetes Deployments on macOS",
     "category": "Developer Tools",
-    "published": false
+    "published": true,
+    "published_date": "December 17, 2026"
   },
   {
     "slug": "privacy-first-voice-automation-macos-document-review-encryption",
