@@ -1604,7 +1604,8 @@
     "keyword": "voice Monte Carlo macOS Numbers",
     "title": "Run Monte Carlo Simulations in Numbers with Voice Commands on macOS",
     "category": "Spreadsheet Math",
-    "published": false
+    "published": true,
+    "published_date": "December 17, 2026"
   },
   {
     "slug": "terminal-shortcut-voice-generator-kubernetes-deployments-macos",
