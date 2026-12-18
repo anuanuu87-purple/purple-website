@@ -1620,6 +1620,77 @@
     "keyword": "privacy voice automation macOS",
     "title": "Privacy-First Voice Automation for Encrypted Document Review on macOS",
     "category": "Privacy & Security",
+    "published": true,
+    "published_date": "December 18, 2026"
+  },
+  {
+    "slug": "voice-driven-macos-terminal-alias-manager",
+    "keyword": "macOS voice terminal alias manager",
+    "title": "Create and Manage macOS Terminal Aliases Hands-Free with Voice Commands",
+    "category": "Voice Automation",
+    "published": false
+  },
+  {
+    "slug": "secure-voice-pdf-data-pipeline-numbers",
+    "keyword": "secure voice PDF to Numbers pipeline",
+    "title": "Secure BYOK-Encrypted Voice Pipeline: Extract PDF Tables Directly into Numbers on macOS",
+    "category": "Privacy & Security",
+    "published": false
+  },
+  {
+    "slug": "ai-agent-vs-cloud-chatbot-macos-productivity-benchmark",
+    "keyword": "desktop AI agent vs cloud chatbot macOS",
+    "title": "Benchmarking Desktop AI Agents vs Cloud Chatbots for macOS Power\u2011User Productivity",
+    "category": "AI Comparison",
+    "published": false
+  },
+  {
+    "slug": "voice-controlled-spotify-mood-playlists-macos",
+    "keyword": "voice controlled Spotify mood playlists macOS",
+    "title": "Design Mood\u2011Based Spotify Playlists on macOS Using Voice\u2011First Commands",
+    "category": "Media Playback",
+    "published": false
+  },
+  {
+    "slug": "hands-free-legal-draft-review-nlp-macos",
+    "keyword": "hands-free legal draft review macOS",
+    "title": "Hands\u2011Free Legal Draft Review in Pages with Voice\u2011Activated NLP Summaries",
+    "category": "Document Drafting",
+    "published": false
+  },
+  {
+    "slug": "voice-automated-web-scrape-credential-vault-macos",
+    "keyword": "voice automated web scrape macOS",
+    "title": "Voice\u2011Guided Web Scraping on macOS with Encrypted Credential Vault Integration",
+    "category": "Automation",
+    "published": false
+  },
+  {
+    "slug": "dynamic-voice-window-tiling-mac-workspaces",
+    "keyword": "dynamic voice window tiling macOS",
+    "title": "Dynamic Voice\u2011Activated Window Tiling Across macOS Workspaces for Multi\u2011Project Flow",
+    "category": "Window Management",
+    "published": false
+  },
+  {
+    "slug": "voice-powered-mac-ml-model-training-numbers",
+    "keyword": "voice powered ML model training macOS Numbers",
+    "title": "Train Machine\u2011Learning Models in Numbers Using Voice\u2011Driven Data Prep and Execution on macOS",
+    "category": "Spreadsheet Math",
+    "published": false
+  },
+  {
+    "slug": "byok-voice-automation-email-attachment-summarizer",
+    "keyword": "BYOK voice email attachment summarizer macOS",
+    "title": "BYOK\u2011Encrypted Voice Automation for Real\u2011Time Summarization of Email Attachments in Mail",
+    "category": "Privacy & Security",
+    "published": false
+  },
+  {
+    "slug": "voice-orchestrated-kubernetes-debugging-mac-terminal",
+    "keyword": "voice orchestrated Kubernetes debugging macOS",
+    "title": "Hands\u2011Free Kubernetes Debugging on macOS: Voice\u2011Orchestrated Terminal Commands and Log Analysis",
+    "category": "Development",
     "published": false
   }
 ]
