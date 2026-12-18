@@ -1628,7 +1628,8 @@
     "keyword": "macOS voice terminal alias manager",
     "title": "Create and Manage macOS Terminal Aliases Hands-Free with Voice Commands",
     "category": "Voice Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 18, 2026"
   },
   {
     "slug": "secure-voice-pdf-data-pipeline-numbers",
