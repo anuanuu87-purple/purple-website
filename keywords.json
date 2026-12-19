@@ -1636,7 +1636,8 @@
     "keyword": "secure voice PDF to Numbers pipeline",
     "title": "Secure BYOK-Encrypted Voice Pipeline: Extract PDF Tables Directly into Numbers on macOS",
     "category": "Privacy & Security",
-    "published": false
+    "published": true,
+    "published_date": "December 19, 2026"
   },
   {
     "slug": "ai-agent-vs-cloud-chatbot-macos-productivity-benchmark",
