@@ -1652,7 +1652,8 @@
     "keyword": "voice controlled Spotify mood playlists macOS",
     "title": "Design Mood\u2011Based Spotify Playlists on macOS Using Voice\u2011First Commands",
     "category": "Media Playback",
-    "published": false
+    "published": true,
+    "published_date": "December 20, 2026"
   },
   {
     "slug": "hands-free-legal-draft-review-nlp-macos",
