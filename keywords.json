@@ -1660,7 +1660,8 @@
     "keyword": "hands-free legal draft review macOS",
     "title": "Hands\u2011Free Legal Draft Review in Pages with Voice\u2011Activated NLP Summaries",
     "category": "Document Drafting",
-    "published": false
+    "published": true,
+    "published_date": "December 20, 2026"
   },
   {
     "slug": "voice-automated-web-scrape-credential-vault-macos",
