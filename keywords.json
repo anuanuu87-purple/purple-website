@@ -1676,7 +1676,8 @@
     "keyword": "dynamic voice window tiling macOS",
     "title": "Dynamic Voice\u2011Activated Window Tiling Across macOS Workspaces for Multi\u2011Project Flow",
     "category": "Window Management",
-    "published": false
+    "published": true,
+    "published_date": "December 21, 2026"
   },
   {
     "slug": "voice-powered-mac-ml-model-training-numbers",
