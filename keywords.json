@@ -1668,7 +1668,8 @@
     "keyword": "voice automated web scrape macOS",
     "title": "Voice\u2011Guided Web Scraping on macOS with Encrypted Credential Vault Integration",
     "category": "Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 21, 2026"
   },
   {
     "slug": "dynamic-voice-window-tiling-mac-workspaces",
