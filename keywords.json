@@ -1692,7 +1692,8 @@
     "keyword": "BYOK voice email attachment summarizer macOS",
     "title": "BYOK\u2011Encrypted Voice Automation for Real\u2011Time Summarization of Email Attachments in Mail",
     "category": "Privacy & Security",
-    "published": false
+    "published": true,
+    "published_date": "December 22, 2026"
   },
   {
     "slug": "voice-orchestrated-kubernetes-debugging-mac-terminal",
