@@ -1684,7 +1684,8 @@
     "keyword": "voice powered ML model training macOS Numbers",
     "title": "Train Machine\u2011Learning Models in Numbers Using Voice\u2011Driven Data Prep and Execution on macOS",
     "category": "Spreadsheet Math",
-    "published": false
+    "published": true,
+    "published_date": "December 22, 2026"
   },
   {
     "slug": "byok-voice-automation-email-attachment-summarizer",
