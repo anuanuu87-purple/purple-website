@@ -1700,6 +1700,77 @@
     "keyword": "voice orchestrated Kubernetes debugging macOS",
     "title": "Hands\u2011Free Kubernetes Debugging on macOS: Voice\u2011Orchestrated Terminal Commands and Log Analysis",
     "category": "Development",
+    "published": true,
+    "published_date": "December 23, 2026"
+  },
+  {
+    "slug": "voice-driven-macOS-terminal-alias-manager",
+    "keyword": "macOS voice terminal alias manager",
+    "title": "Voice-Driven macOS Terminal Alias Manager for Seamless Hands-Free Command Execution",
+    "category": "Voice Automation",
+    "published": false
+  },
+  {
+    "slug": "encrypted-voice-pdf-ocr-numbers",
+    "keyword": "encrypted voice PDF OCR macOS Numbers",
+    "title": "Voice-Controlled OCR of Scanned PDFs Directly into Numbers with BYOK Encryption on macOS",
+    "category": "Document Automation",
+    "published": false
+  },
+  {
+    "slug": "ai-agent-vs-cloud-chatbot-productivity-study",
+    "keyword": "desktop AI agents vs cloud chatbots productivity macOS",
+    "title": "Desktop AI Agents vs Cloud Chatbots: A Data-Driven Productivity Study for macOS Power Users",
+    "category": "AI Comparison",
+    "published": false
+  },
+  {
+    "slug": "voice-automated-spotify-mood-playlist-curation",
+    "keyword": "voice automated Spotify mood playlist macOS",
+    "title": "Voice-Automated Spotify Mood Playlist Curation for macOS: Hands-Free Music Management",
+    "category": "Media Playback",
+    "published": false
+  },
+  {
+    "slug": "byok-secure-voice-email-summary-mac",
+    "keyword": "BYOK secure voice email summary macOS",
+    "title": "BYOK-Enabled Secure Voice Email Summaries in macOS Mail for Confidential Communication",
+    "category": "Privacy & Security",
+    "published": false
+  },
+  {
+    "slug": "dynamic-voice-window-arrangement-workspaces",
+    "keyword": "dynamic voice window arrangement macOS workspaces",
+    "title": "Dynamic Voice-Controlled Window Arrangement Across macOS Workspaces for Multi-Project Efficiency",
+    "category": "Window Management",
+    "published": false
+  },
+  {
+    "slug": "hands-free-monte-carlo-numbers-voice",
+    "keyword": "hands-free Monte Carlo simulation Numbers macOS voice",
+    "title": "Hands-Free Monte Carlo Simulations in Numbers Using Voice Commands on macOS",
+    "category": "Spreadsheet Math",
+    "published": false
+  },
+  {
+    "slug": "voice-powered-web-scraper-with-credential-vault",
+    "keyword": "voice powered web scraper macOS credential vault",
+    "title": "Voice-Powered Web Scraper Integrated with a Local Credential Vault for Secure macOS Automation",
+    "category": "Web Scraping",
+    "published": false
+  },
+  {
+    "slug": "secure-voice-driven-kubernetes-debugging-mac",
+    "keyword": "secure voice driven Kubernetes debugging macOS",
+    "title": "Secure Voice-Driven Kubernetes Debugging on macOS: Real-Time Log Analysis and Pod Management",
+    "category": "Developer Tools",
+    "published": false
+  },
+  {
+    "slug": "privacy-first-voice-automation-document-review",
+    "keyword": "privacy first voice automation document review macOS",
+    "title": "Privacy-First Voice Automation for Confidential Document Review and Redaction on macOS",
+    "category": "Document Drafting",
     "published": false
   }
 ]
