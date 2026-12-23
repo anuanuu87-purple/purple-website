@@ -1708,7 +1708,8 @@
     "keyword": "macOS voice terminal alias manager",
     "title": "Voice-Driven macOS Terminal Alias Manager for Seamless Hands-Free Command Execution",
     "category": "Voice Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 23, 2026"
   },
   {
     "slug": "encrypted-voice-pdf-ocr-numbers",
