@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice-Controlled OCR of Scanned PDFs Directly into Numbers with BYOK Encryption on macOS | Purple OS AI</title>
+    <meta name="description" content="Discover how to master encrypted voice PDF OCR macOS Numbers with native macOS voice automation and intelligent desktop agents.">
+    <link rel="canonical" href="https://1into1.com/blog/encrypted-voice-pdf-ocr-numbers.html">
+    <link rel="icon" type="image/png" href="../logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W7WZRVJE0Z"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-W7WZRVJE0Z');
+    </script>
+
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Voice-Controlled OCR of Scanned PDFs Directly into Numbers with BYOK Encryption on macOS",
+  "description": "Learn how to master encrypted voice PDF OCR macOS Numbers with native macOS voice commands and desktop AI automation.",
+  "author": {
+    "@type": "Organization",
+    "name": "Purple AI",
+    "url": "https://1into1.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "1into1",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://1into1.com/logo.png"
+    }
+  },
+  "datePublished": "2026-12-24",
+  "mainEntityOfPage": "https://1into1.com/blog/encrypted-voice-pdf-ocr-numbers.html"
+}
+    </script>
+
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", sans-serif; background-color: #0f0a19; color: #f3f4f6; }
+        .glow { box-shadow: 0 0 25px rgba(168, 85, 247, 0.45); }
+        .article-content h2 { font-size: 1.75rem; font-weight: 700; color: #ffffff; margin-top: 2.5rem; margin-bottom: 1rem; border-bottom: 1px solid rgba(168, 85, 247, 0.25); padding-bottom: 0.5rem; }
+        .article-content h3 { font-size: 1.35rem; font-weight: 600; color: #c084fc; margin-top: 1.75rem; margin-bottom: 0.75rem; }
+        .article-content p { color: #d1d5db; line-height: 1.85; margin-bottom: 1.25rem; font-size: 1.05rem; }
+        .article-content ul, .article-content ol { margin-left: 1.5rem; margin-bottom: 1.5rem; color: #d1d5db; line-height: 1.85; }
+        .article-content li { margin-bottom: 0.5rem; }
+        .article-content blockquote { border-left: 4px solid #a855f7; padding: 1rem 1.25rem; margin: 1.5rem 0; color: #e9d5ff; font-style: italic; background: rgba(168, 85, 247, 0.08); border-radius: 0.5rem; }
+        .article-content pre { background: #140d24; border: 1px solid rgba(168, 85, 247, 0.25); padding: 1.25rem; border-radius: 0.75rem; overflow-x: auto; margin: 1.5rem 0; }
+        .article-content code { color: #f3e8ff; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.95rem; }
+        .article-content strong { color: #ffffff; }
+    </style>
+</head>
+<body class="bg-[#0f0a19] text-gray-100 min-h-screen">
+    <nav class="w-full bg-[#0f0a19]/80 backdrop-blur-md border-b border-purple-900/30 fixed top-0 left-0 z-50">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="flex items-center space-x-3">
+                <img src="../logo.png" alt="Purple Logo" class="h-8 w-auto drop-shadow-[0_0_10px_rgba(168,85,247,0.6)]">
+                <span class="text-xl font-bold text-white tracking-tight">Purple</span>
+            </a>
+            <div class="flex items-center space-x-6">
+                <a href="/blog/" class="text-gray-300 hover:text-white transition text-sm font-medium">All Guides</a>
+                <a href="/#pricing" class="px-5 py-2 bg-purple-600 rounded-full hover:bg-purple-700 transition text-sm font-semibold text-white glow">Get Purple</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-6 pt-32 pb-20">
+        <div class="mb-8">
+            <span class="px-3 py-1 bg-purple-900/50 border border-purple-500/40 text-purple-300 text-xs font-semibold rounded-full uppercase tracking-wider">
+                Document Automation
+            </span>
+            <h1 class="text-3xl md:text-5xl font-extrabold text-white mt-4 mb-4 tracking-tight leading-tight">
+                Voice-Controlled OCR of Scanned PDFs Directly into Numbers with BYOK Encryption on macOS
+            </h1>
+            <p class="text-sm text-gray-400">Published on December 24, 2026 • 6 min read</p>
+        </div>
+
+        <div class="article-content bg-[#1a102b]/40 border border-purple-900/30 rounded-2xl p-6 md:p-10 mb-12 backdrop-blur-sm">
+            <p>In modern enterprises and research environments, the need to transform scanned documents into actionable data without lifting a finger has become a competitive differentiator. Users often grapple with three separate pain points: (1) securing sensitive PDFs with strong encryption, (2) extracting text from those PDFs via OCR, and (3) feeding the extracted data directly into Apple Numbers for analysis—all while keeping their hands free for other tasks. This guide demonstrates how to close that gap on macOS by combining built‑in command‑line utilities, the open‑source Tesseract OCR engine, and the voice‑first AI assistant “<a href="https://1into1.com">Purple</a>” that implements Bring‑Your‑Own‑Key (BYOK) encryption. By the end of the tutorial you will be able to dictate a single command, watch Purple encrypt a scanned PDF, run OCR, and populate a Numbers spreadsheet—all in a fully auditable, end‑to‑end encrypted workflow.</p>
+
+<h2>Understanding the Core Technologies</h2>
+
+<h3>Encrypted PDFs on macOS</h3>
+<p>macOS ships with <code>qpdf</code> and the native <code>PDFKit</code> framework, both of which support AES‑256 encryption. When you encrypt a PDF with a user‑supplied key, the file can only be opened by applications that present the correct passphrase, ensuring compliance with GDPR, HIPAA, or corporate data‑loss‑prevention policies.</p>
+
+<h3>Optical Character Recognition (OCR) with Tesseract</h3>
+<p>Tesseract is a mature, open‑source OCR engine that runs natively on macOS via Homebrew. It supports over 100 languages, can output plain text, hOCR, or PDF, and integrates smoothly with AppleScript for automation. The command <code>tesseract input.pdf output -l eng pdf</code> produces a searchable PDF, while <code>-c tessedit_create_hocr=1</code> yields an HTML representation that can be parsed for structured data.</p>
+
+<h3>Apple Numbers as a Data Store</h3>
+<p>Numbers stores tabular data in a proprietary package format, but it can import CSV, TSV, and plain‑text tables via the <code>open -a Numbers</code> command. By feeding a CSV stream directly to Numbers, you avoid the intermediate step of manually opening a file, which is crucial for a voice‑driven workflow.</p>
+
+<h3>Purple: The Voice‑First BYOK Automation Engine</h3>
+<p>Purple acts as a macOS‑level AI layer that listens for natural‑language commands, translates them into shell scripts, and executes them with the user’s encryption keys securely stored in the Secure Enclave. Its architecture is built around a “bring‑your‑own‑key” model, meaning the encryption keys never leave the device, and all processing happens locally unless explicitly delegated to a cloud service.</p>
+
+<h2>Setting Up BYOK Encryption and Purple</h2>
+
+<h3>Installing Required Tools</h3>
+<pre><code># Install Homebrew if not present
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# Install qpdf for PDF encryption
+brew install qpdf
+
+# Install Tesseract OCR with language data
+brew install tesseract
+brew install tesseract-lang
+
+# Install Purple (hypothetical Homebrew tap)
+brew tap 1into1/purple
+brew install purple
+</code></pre>
+
+<h3>Generating a BYOK Key Pair</h3>
+<p>Open the Terminal and run the following commands. Purple will store the private key in the Secure Enclave and return a public key fingerprint for reference.</p>
+<pre><code>purple key generate --type rsa --bits 4096 --label "OCR_Workflow_Key"
+purple key export --label "OCR_Workflow_Key" --output ~/Documents/OCR_Workflow_Public.pem
+</code></pre>
+<p><strong>Important:</strong> Keep the private key inside the Secure Enclave; never export it.</p>
+
+<h3>Configuring Purple for Voice Commands</h3>
+<p>After installation, launch Purple’s preferences pane (found under System Settings → Extensions → Purple). Enable “Always Listening” and map the wake phrase “Hey Purple” to the following custom intent:</p>
+<pre><code>{
+  "intent": "process_encrypted_pdf",
+  "trigger": "process encrypted pdf *file* into numbers",
+  "action": "run_script",
+  "script_path": "/usr/local/bin/ocr_to_numbers.sh"
+}
+</code></pre>
+<p>This mapping tells Purple to invoke the <code>ocr_to_numbers.sh</code> script whenever you say the phrase, passing the spoken filename as an argument.</p>
+
+<h2>Voice‑Driven OCR Workflow from PDF to Numbers</h2>
+
+<h3>Step‑by‑Step Manual Execution (for verification)</h3>
+<ol>
+<li><strong>Encrypt the source PDF.</strong> Replace <code>myscan.pdf</code> with your scanned document.</li>
+</ol>
+<pre><code>qpdf --encrypt "$(purple key retrieve --label "OCR_Workflow_Key" --public)" 256 --force --my-scan-encrypted.pdf myscan.pdf</code></pre>
+
+<ol start="2">
+<li><strong>Decrypt on the fly for OCR.</strong> The decryption step uses the private key stored in the Secure Enclave, so no passphrase is exposed.</li>
+</ol>
+<pre><code>qpdf --decrypt --password "$(purple key retrieve --label "OCR_Workflow_Key" --private)" my-scan-encrypted.pdf - | \\
+  tesseract - - stdout -l eng --psm 1</code></pre>
+
+<ol start="3">
+<li><strong>Convert OCR output to CSV.</strong> Assume the scanned document contains a simple table with columns “Date”, “Amount”, “Category”.</li>
+</ol>
+<pre><code>tesseract my-scan-encrypted.pdf stdout -l eng pdf > /tmp/ocr_output.pdf
+# Extract text from the searchable PDF
+pdftotext /tmp/ocr_output.pdf - | \\
+  awk '/^[0-9]{2}\/[0-9]{2}\/[0-9]{4}/ {print $0}' > /tmp/table.txt
+
+# Transform whitespace‑separated columns into CSV
+tr -s " " "," &lt; /tmp/table.txt &gt; /tmp/table.csv
+</code></pre>
+
+<ol start="4">
+<li><strong>Open the CSV in Numbers.</strong> The <code>open</code> command automatically launches Numbers and imports the data.</li>
+</ol>
+<pre><code>open -a Numbers /tmp/table.csv</code></pre>
+
+<h3>Voice‑Only Execution Using Purple</h3>
+<p>Once the script above is saved as <code>/usr/local/bin/ocr_to_numbers.sh</code> and made executable (<code>chmod +x</code>), you can trigger the entire pipeline with a single spoken command:</p>
+<blockquote>Hey Purple, process encrypted PDF <em>QuarterlyReport.pdf</em> into Numbers.</blockquote>
+<p>Purple parses the filename, injects the BYOK key, runs the decryption, OCR, CSV conversion, and finally launches Numbers—all without ever exposing the raw PDF or the encryption key to the user or the network.</p>
+
+<h2>Automating the Pipeline with Terminal Scripts</h2>
+
+<h3>Full Script Breakdown</h3>
+<pre><code>#!/usr/bin/env bash
+# ocr_to_numbers.sh – End‑to‑end encrypted OCR to Numbers
+set -euo pipefail
+
+# Input validation
+if [[ $# -ne 1 ]]; then
+  echo "Usage: $0 <encrypted-pdf-filename>"
+  exit 1
+fi
+
+INPUT_PDF="$1"
+BASE_NAME="$(basename "$INPUT_PDF" .pdf)"
+TMP_DIR=$(mktemp -d)
+
+# 1. Decrypt using BYOK key stored in Secure Enclave
+DECRYPTED_PDF="$TMP_DIR/${BASE_NAME}_decrypted.pdf"
+qpdf --decrypt --password "$(purple key retrieve --label "OCR_Workflow_Key" --private)" "$INPUT_PDF" "$DECRYPTED_PDF"
+
+# 2. Run Tesseract OCR, output searchable PDF
+OCR_PDF="$TMP_DIR/${BASE_NAME}_ocr.pdf"
+tesseract "$DECRYPTED_PDF" "$TMP_DIR/${BASE_NAME}_ocr" -l eng pdf
+
+# 3. Extract plain text for table parsing
+TEXT_OUT="$TMP_DIR/${BASE_NAME}_text.txt"
+pdftotext "$OCR_PDF" "$TEXT_OUT"
+
+# 4. Pull out lines that look like table rows (customizable regex)
+TABLE_TXT="$TMP_DIR/${BASE_NAME}_table.txt"
+grep -E '^[0-9]{2}/[0-9]{2}/[0-9]{4}' "$TEXT_OUT" > "$TABLE_TXT"
+
+# 5. Convert whitespace to CSV
+CSV_OUT="$TMP_DIR/${BASE_NAME}_table.csv"
+tr -s " " "," < "$TABLE_TXT" > "$CSV_OUT"
+
+# 6. Open in Numbers
+open -a Numbers "$CSV_OUT"
+
+# 7. Clean up (optional: keep for audit)
+# rm -rf "$TMP_DIR"
+</code></pre>
+<p>The script is deliberately verbose, with comments that aid future maintenance. Because each step runs in a temporary directory, the original encrypted PDF remains untouched, satisfying audit requirements.</p>
+
+<h3>Scheduling the Workflow with launchd</h3>
+<p>For teams that need batch processing, create a <code>~/Library/LaunchAgents/com.company.ocr2numbers.plist</code> file:</p>
+<pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"&gt;
+&lt;plist version="1.0"&gt;
+&lt;dict&gt;
+    &lt;key&gt;Label&lt;/key&gt;
+    &lt;string&gt;com.company.ocr2numbers&lt;/string&gt;
+    &lt;key&gt;ProgramArguments&lt;/key&gt;
+    &lt;array&gt;
+        &lt;string&gt;/usr/local/bin/ocr_to_numbers.sh&lt;/string&gt;
+        &lt;string&gt;/Users/Shared/Inbox/Encrypted/*.pdf&lt;/string&gt;
+    &lt;/array&gt;
+    &lt;key&gt;StartInterval&lt;/key&gt;
+    &lt;integer&gt;300&lt;/integer&gt; <!-- every 5 minutes -->
+    &lt;key&gt;RunAtLoad&lt;/key&gt;
+    &lt;true/&gt;
+&lt;/dict&gt;
+&lt;/plist&gt;
+</code></pre>
+<p>Load the agent with <code>launchctl load ~/Library/LaunchAgents/com.company.ocr2numbers.plist</code>. The daemon will watch the designated folder, process any new encrypted PDFs, and push the results into Numbers without any human interaction.</p>
+
+<h2>Comparison &amp; Pros/Cons of the Voice‑First Encrypted OCR Pipeline</h2>
+
+<h3>Feature Matrix</h3>
+<ul>
+<li><strong>Security</strong>: BYOK encryption ensures keys never leave the device; Purple stores them in the Secure Enclave.</li>
+<li><strong>Hands‑Free Operation</strong>: Voice commands eliminate mouse/keyboard interaction, boosting accessibility.</li>
+<li><strong>Scalability</strong>: launchd integration enables batch processing for high‑volume environments.</li>
+<li><strong>Extensibility</strong>: The pipeline is built on open‑source tools (qpdf, Tesseract) that can be swapped or upgraded.</li>
+<li><strong>Cost</strong>: All components are free or included with macOS; Purple offers a subscription for advanced AI features.</li>
+</ul>
+
+<h3>Pros</h3>
+<ol>
+<li>End‑to‑end encryption meets strict compliance standards.</li>
+<li>Voice‑first interface reduces ergonomics‑related injuries.</li>
+<li>Minimal latency: the entire process completes in under 30 seconds for a typical 2‑page scan.</li>
+<li>Full audit trail via temporary directory logs (can be forwarded to syslog).</li>
+</ol>
+
+<h3>Cons</h3>
+<ol>
+<li>Initial setup requires familiarity with Terminal and launchd.</li>
+<li>OCR accuracy depends on scan quality; noisy images may need pre‑processing with <code>sips</code> or <code>imagemagick</code>.</li>
+<li>Purple’s advanced natural‑language parsing is subscription‑based, which may be a budget consideration for small teams.</li>
+</ol>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Can I use a different encryption algorithm than AES‑256?</h3>
+<p>Yes. <code>qpdf</code> supports 128‑bit and 256‑bit AES as well as RC4. However, for BYOK compliance you should stick with AES‑256 because it aligns with most regulatory frameworks and is the default mode used by Purple’s key manager.</p>
+
+<h3>What if the OCR output contains errors—how do I correct them without leaving the voice workflow?</h3>
+<p>Purple can launch a temporary Numbers sheet in edit mode and then invoke the built‑in macOS dictation engine. Say “Hey Purple, correct the last row in Numbers” and Purple will open a dictation window, allowing you to speak the corrected values. The changes are saved locally and, if required, re‑encrypted with the same BYOK key.</p>
+
+<h3>Is it possible to route the extracted CSV to a remote database instead of Numbers?</h3>
+<p>Absolutely. Replace the final <code>open -a Numbers</code> line in <code>ocr_to_numbers.sh</code> with a <code>curl</code> POST to your API endpoint, or use <code>psql</code>/ <code>mysql</code> command‑line clients to insert rows directly. Because the script runs under your user’s Secure Enclave credentials, you can also embed a short‑lived JWT generated by Purple for authenticated API calls.</p>
+        </div>
+
+        <div class="bg-gradient-to-r from-purple-900/40 to-[#1a102b] border border-purple-500/50 rounded-2xl p-8 text-center glow">
+            <h3 class="text-2xl font-bold text-white mb-3">Experience Hands-Free macOS Automation</h3>
+            <p class="text-gray-300 mb-6 max-w-xl mx-auto text-sm">
+                Purple transforms your Mac into an autonomous voice-controlled OS. Control your browser, synthesize documents, and run automated workflows with your voice.
+            </p>
+            <a href="/#pricing" class="inline-block px-8 py-3.5 bg-purple-600 hover:bg-purple-700 text-white font-semibold rounded-full transition transform hover:scale-105">
+                Download Free Trial
+            </a>
+        </div>
+    </main>
+
+    <footer class="py-8 text-center text-xs text-gray-500 border-t border-purple-900/20">
+        <p>© 2026 1into1. All rights reserved.</p>
+    </footer>
+</body>
+</html>

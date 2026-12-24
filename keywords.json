@@ -1716,7 +1716,8 @@
     "keyword": "encrypted voice PDF OCR macOS Numbers",
     "title": "Voice-Controlled OCR of Scanned PDFs Directly into Numbers with BYOK Encryption on macOS",
     "category": "Document Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 24, 2026"
   },
   {
     "slug": "ai-agent-vs-cloud-chatbot-productivity-study",
