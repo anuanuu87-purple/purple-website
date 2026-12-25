@@ -1732,7 +1732,8 @@
     "keyword": "voice automated Spotify mood playlist macOS",
     "title": "Voice-Automated Spotify Mood Playlist Curation for macOS: Hands-Free Music Management",
     "category": "Media Playback",
-    "published": false
+    "published": true,
+    "published_date": "December 25, 2026"
   },
   {
     "slug": "byok-secure-voice-email-summary-mac",
