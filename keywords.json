@@ -1740,7 +1740,8 @@
     "keyword": "BYOK secure voice email summary macOS",
     "title": "BYOK-Enabled Secure Voice Email Summaries in macOS Mail for Confidential Communication",
     "category": "Privacy & Security",
-    "published": false
+    "published": true,
+    "published_date": "December 25, 2026"
   },
   {
     "slug": "dynamic-voice-window-arrangement-workspaces",
