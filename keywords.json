@@ -1756,7 +1756,8 @@
     "keyword": "hands-free Monte Carlo simulation Numbers macOS voice",
     "title": "Hands-Free Monte Carlo Simulations in Numbers Using Voice Commands on macOS",
     "category": "Spreadsheet Math",
-    "published": false
+    "published": true,
+    "published_date": "December 26, 2026"
   },
   {
     "slug": "voice-powered-web-scraper-with-credential-vault",
