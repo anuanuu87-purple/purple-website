@@ -1748,7 +1748,8 @@
     "keyword": "dynamic voice window arrangement macOS workspaces",
     "title": "Dynamic Voice-Controlled Window Arrangement Across macOS Workspaces for Multi-Project Efficiency",
     "category": "Window Management",
-    "published": false
+    "published": true,
+    "published_date": "December 26, 2026"
   },
   {
     "slug": "hands-free-monte-carlo-numbers-voice",
