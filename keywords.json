@@ -1764,7 +1764,8 @@
     "keyword": "voice powered web scraper macOS credential vault",
     "title": "Voice-Powered Web Scraper Integrated with a Local Credential Vault for Secure macOS Automation",
     "category": "Web Scraping",
-    "published": false
+    "published": true,
+    "published_date": "December 27, 2026"
   },
   {
     "slug": "secure-voice-driven-kubernetes-debugging-mac",
