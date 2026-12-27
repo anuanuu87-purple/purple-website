@@ -1772,7 +1772,8 @@
     "keyword": "secure voice driven Kubernetes debugging macOS",
     "title": "Secure Voice-Driven Kubernetes Debugging on macOS: Real-Time Log Analysis and Pod Management",
     "category": "Developer Tools",
-    "published": false
+    "published": true,
+    "published_date": "December 27, 2026"
   },
   {
     "slug": "privacy-first-voice-automation-document-review",
