@@ -1780,6 +1780,77 @@
     "keyword": "privacy first voice automation document review macOS",
     "title": "Privacy-First Voice Automation for Confidential Document Review and Redaction on macOS",
     "category": "Document Drafting",
+    "published": true,
+    "published_date": "December 28, 2026"
+  },
+  {
+    "slug": "voice-activated-git-workflow-automation-macos-terminal",
+    "keyword": "voice git automation macos",
+    "title": "Voice-Activated Git Workflow Automation in macOS Terminal",
+    "category": "Voice Automation",
+    "published": false
+  },
+  {
+    "slug": "secure-voice-controlled-pdf-data-extraction-to-numbers-byok",
+    "keyword": "secure voice pdf extraction macos",
+    "title": "Secure Voice-Controlled PDF Data Extraction to Numbers with BYOK Encryption",
+    "category": "Document Automation",
+    "published": false
+  },
+  {
+    "slug": "hands-free-spreadsheet-forecasting-in-numbers-using-voice-prompts",
+    "keyword": "hands-free spreadsheet forecasting macos",
+    "title": "Hands-Free Spreadsheet Forecasting in Numbers Using Voice Prompts",
+    "category": "Spreadsheet Automation",
+    "published": false
+  },
+  {
+    "slug": "desktop-ai-agents-vs-cloud-chatbots-macos-task-automation-study",
+    "keyword": "desktop AI agents vs cloud chatbots macos",
+    "title": "Comparing Desktop AI Agents and Cloud Chatbots for macOS Task Automation",
+    "category": "AI Comparison",
+    "published": false
+  },
+  {
+    "slug": "voice-driven-spotify-queue-management-for-focused-work-macos",
+    "keyword": "voice spotify queue macos",
+    "title": "Voice-Driven Spotify Queue Management for Focused Work Sessions on macOS",
+    "category": "Media Playback",
+    "published": false
+  },
+  {
+    "slug": "automated-voice-powered-web-scraping-with-encrypted-credential-store",
+    "keyword": "voice web scraping macos encrypted",
+    "title": "Automated Voice-Powered Web Scraping with Encrypted Credential Store on macOS",
+    "category": "Web Scraping",
+    "published": false
+  },
+  {
+    "slug": "dynamic-voice-controlled-window-snap-layouts-multi-monitor-macos",
+    "keyword": "voice window management macos multi-monitor",
+    "title": "Dynamic Voice-Controlled Window Snap Layouts for Multi-Monitor macOS Setups",
+    "category": "Window Management",
+    "published": false
+  },
+  {
+    "slug": "privacy-first-voice-scripting-for-confidential-email-summaries-macos-mail",
+    "keyword": "privacy voice email summaries macos",
+    "title": "Privacy-First Voice Scripting for Confidential Email Summaries in macOS Mail",
+    "category": "Privacy & Security",
+    "published": false
+  },
+  {
+    "slug": "voice-enabled-terminal-alias-generator-for-docker-compose-macos",
+    "keyword": "voice terminal alias docker macos",
+    "title": "Voice-Enabled Terminal Alias Generator for Docker Compose on macOS",
+    "category": "Developer Tools",
+    "published": false
+  },
+  {
+    "slug": "byok-encrypted-voice-automation-for-real-time-pdf-redaction-macos-preview",
+    "keyword": "byok voice pdf redaction macos",
+    "title": "BYOK-Encrypted Voice Automation for Real-Time PDF Redaction in macOS Preview",
+    "category": "Privacy & Security",
     "published": false
   }
 ]
