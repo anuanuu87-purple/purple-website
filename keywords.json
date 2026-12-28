@@ -1788,7 +1788,8 @@
     "keyword": "voice git automation macos",
     "title": "Voice-Activated Git Workflow Automation in macOS Terminal",
     "category": "Voice Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 28, 2026"
   },
   {
     "slug": "secure-voice-controlled-pdf-data-extraction-to-numbers-byok",
