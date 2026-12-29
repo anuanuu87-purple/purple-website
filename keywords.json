@@ -1796,7 +1796,8 @@
     "keyword": "secure voice pdf extraction macos",
     "title": "Secure Voice-Controlled PDF Data Extraction to Numbers with BYOK Encryption",
     "category": "Document Automation",
-    "published": false
+    "published": true,
+    "published_date": "December 29, 2026"
   },
   {
     "slug": "hands-free-spreadsheet-forecasting-in-numbers-using-voice-prompts",
