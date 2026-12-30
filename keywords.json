@@ -1820,7 +1820,8 @@
     "keyword": "voice spotify queue macos",
     "title": "Voice-Driven Spotify Queue Management for Focused Work Sessions on macOS",
     "category": "Media Playback",
-    "published": false
+    "published": true,
+    "published_date": "December 30, 2026"
   },
   {
     "slug": "automated-voice-powered-web-scraping-with-encrypted-credential-store",
