@@ -1828,7 +1828,8 @@
     "keyword": "voice web scraping macos encrypted",
     "title": "Automated Voice-Powered Web Scraping with Encrypted Credential Store on macOS",
     "category": "Web Scraping",
-    "published": false
+    "published": true,
+    "published_date": "December 31, 2026"
   },
   {
     "slug": "dynamic-voice-controlled-window-snap-layouts-multi-monitor-macos",
