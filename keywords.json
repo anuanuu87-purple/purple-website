@@ -1836,7 +1836,8 @@
     "keyword": "voice window management macos multi-monitor",
     "title": "Dynamic Voice-Controlled Window Snap Layouts for Multi-Monitor macOS Setups",
     "category": "Window Management",
-    "published": false
+    "published": true,
+    "published_date": "December 31, 2026"
   },
   {
     "slug": "privacy-first-voice-scripting-for-confidential-email-summaries-macos-mail",
