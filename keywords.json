@@ -1852,7 +1852,8 @@
     "keyword": "voice terminal alias docker macos",
     "title": "Voice-Enabled Terminal Alias Generator for Docker Compose on macOS",
     "category": "Developer Tools",
-    "published": false
+    "published": true,
+    "published_date": "January 01, 2027"
   },
   {
     "slug": "byok-encrypted-voice-automation-for-real-time-pdf-redaction-macos-preview",
