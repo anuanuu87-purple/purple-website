@@ -1868,7 +1868,8 @@
     "keyword": "macOS voice terminal shortcuts",
     "title": "Optimizing macOS Terminal Workflows with Voice-Activated Shortcuts",
     "category": "Voice Automation",
-    "published": false
+    "published": true,
+    "published_date": "January 02, 2027"
   },
   {
     "slug": "hands-free-pdf-annotation-numbers-integration",
